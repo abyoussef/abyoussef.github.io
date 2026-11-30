@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#153a35">
+  <meta name="description" content="Youssef's research interests: quantum science, artificial intelligence, and scientific machine learning for numerical simulations.">
+  <title>Youssef | Academic homepage</title>
+  <style>
+    :root { --ink:#153a35; --paper:#faf8f1; --rule:#c9cfc5; --accent:#d9edae }
+    * { box-sizing:border-box }
+    body { margin:0; color:var(--ink); background:var(--paper); font:1.04rem/1.6 system-ui,sans-serif }
+    header,main,footer { width:min(1040px,90%); margin:auto }
+    header,nav,footer { display:flex; gap:1.2rem; align-items:center; flex-wrap:wrap }
+    header,footer { justify-content:space-between; padding:1.2rem 0 }
+    header { border-bottom:1px solid var(--ink) }
+    a { color:inherit; text-underline-offset:.25em }
+    a:hover { color:#536d28 }
+    a:focus-visible { outline:2px solid currentColor; outline-offset:4px }
+    .brand { font: bold 1.45rem Georgia,serif; text-decoration:none }
+    nav { font-size:.9rem }
+    .hero { display:grid; grid-template-columns:1.4fr 1fr; gap:6%; align-items:center; padding:clamp(2rem,6vw,5rem) 0 }
+    .label,figcaption { font:600 .74rem/1.5 ui-monospace,monospace; text-transform:uppercase; letter-spacing:.12em }
+    h1,h2,h3 { font-family:Georgia,serif; font-weight:normal; line-height:1.1; margin:0 }
+    h1 { font-size:clamp(4rem,9vw,7.8rem); letter-spacing:-.06em; margin:.1em 0 }
+    h2 { font-size:clamp(2rem,4vw,3rem); margin:.18em 0 }
+    h3 { font-size:1.5rem }
+    p { max-width:55ch; margin:.6em 0 }
+    figure { margin:0; background:var(--ink); color:var(--accent); padding:1rem }
+    svg { display:block; width:100%; height:auto }
+    figcaption { border-top:1px solid #799488; padding-top:.7rem }
+    .entry { display:grid; grid-template-columns:1fr 1.65fr; gap:5%; padding:2.4rem 0; border-top:1px solid var(--rule) }
+    #publications section + section { margin-top:1.3rem; padding-top:1.3rem; border-top:1px solid var(--rule) }
+    footer { border-top:1px solid var(--ink); font-size:.87rem }
+    @media(max-width:640px) {
+      .hero,.entry { grid-template-columns:1fr; gap:1.2rem }
+      figure { max-width:340px } nav { gap:.8rem }
+    }
+  </style>
+</head>
+<body id="top">
+  <header>
+    <a class="brand" href="#top">Youssef</a>
+    <nav aria-label="Page sections"><a href="#profile">Profile</a><a href="#research">Research</a><a href="#publications">Publications</a><a href="#about">About me</a></nav>
+  </header>
+  <main>
+    <section class="hero" id="profile">
+      <div>
+        <p class="label">Personal academic homepage</p>
+        <h1>Youssef</h1>
+        <p>My research interests span quantum science, artificial intelligence, and scientific machine learning (SciML) for numerical simulations.</p>
+      </div>
+      <figure>
+        <svg viewBox="0 0 360 200" role="img" aria-label="Overlapping circles labeled Quantum, AI, and SciML">
+          <defs><pattern id="grid" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#668278"/></pattern></defs>
+          <rect width="360" height="200" fill="url(#grid)"/>
+          <g fill="none" stroke-width="2"><circle cx="144" cy="118" r="63" stroke="#f8cb91"/><circle cx="216" cy="118" r="63" stroke="#a8d7dc"/><circle cx="180" cy="70" r="63" stroke="#d9edae"/></g>
+          <g fill="#faf8f1" text-anchor="middle" font-family="system-ui,sans-serif" font-size="15"><text x="180" y="46">Quantum</text><text x="121" y="142">AI</text><text x="238" y="142">SciML</text></g>
+        </svg>
+        <figcaption>Fig. 01 &mdash; Research interests</figcaption>
+      </figure>
+    </section>
+    <section class="entry" id="research">
+      <div><span class="label">01 / Research</span><h2>Research interests</h2></div>
+      <article><h3>Scientific machine learning for numerical simulations</h3><p>Numerical solvers use equations to predict how a system evolves. Scientific machine learning combines those equations with models learned from data. In quantum science, one question is how to approximate a simulation more quickly without losing the physical behavior that matters.</p></article>
+    </section>
+    <section class="entry" id="publications">
+      <div><span class="label">02 / Academic record</span><h2>Publications</h2></div>
+      <div>
+        <section><h3>Papers</h3><p>No publications are listed here yet.</p></section>
+        <section id="talks"><h3>Talks</h3><p>No talks are listed here yet.</p></section>
+        <section id="conferences"><h3>Conferences</h3><p>No conferences are listed here yet.</p></section>
+      </div>
+    </section>
+    <section class="entry" id="about">
+      <div><span class="label">03 / Beyond research</span><h2>About me</h2></div>
+      <div><h3>Personal interests</h3>
+        <!-- Replace this placeholder with a first-person note about your hobbies. -->
+        <p>More about my life outside research coming soon.</p>
+      </div>
+    </section>
+  </main>
+  <footer><span>Youssef &middot; Academic homepage</span><a href="#top">Back to top &uarr;</a></footer>
+</body>
+</html>
